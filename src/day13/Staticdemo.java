@@ -1,0 +1,38 @@
+package day13;
+
+public class Staticdemo {
+
+	static  int a=20;
+	static  int b=30;
+	
+	static void m1()
+	{
+		System.out.println("This is non static method..");
+		
+	}
+	
+	void m2()
+	{
+		System.out.println("This is non static method....");
+	}
+	
+	void m()
+	
+	{
+		System.out.println(a);
+		System.out.println(b);
+		m1();
+		m2();
+		
+	}
+	
+	public static void main(String[] args) {
+		
+		System.out.println(a);
+		m1();
+	
+		
+		
+	}
+
+}
